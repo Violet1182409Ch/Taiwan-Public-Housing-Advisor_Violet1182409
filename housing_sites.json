@@ -1,0 +1,212 @@
+{
+  "work_hubs": {
+    "W1": { "name": "Zhongshan", "prob": 0.30 },
+    "W2": { "name": "Xinyi", "prob": 0.15 },
+    "W3": { "name": "Nangang", "prob": 0.17 },
+    "W4": { "name": "Banqiao", "prob": 0.26 },
+    "W5": { "name": "Neihu", "prob": 0.10 },
+    "W6": { "name": "Linkou", "prob": 0.02 }
+  },
+  "sites": [
+    {
+      "id": "R1",
+      "name": "新北莒光",
+      "city": "New Taipei",
+      "district": "Zhonghe",
+      "status": "recruiting",
+      "rents_ntd": {
+        "1BR": { "low": 7000, "mid": 11000, "high": 14000 },
+        "2BR": { "low": 12000, "mid": 20000, "high": 24000 },
+        "3BR": { "low": 16000, "mid": 26000, "high": 31000 }
+      },
+      "market_rent_ntd": { "1BR": 18000, "2BR": 28000, "3BR": 33000 },
+      "quota": { "1BR": 182, "2BR": 85, "3BR": 29 },
+      "historical_win_rate": 0.028,
+      "income_cap_ntd": { "mid": 27000, "high": 62000 },
+      "commute_minutes": { "W1": 40, "W2": 52, "W3": 41, "W4": 11, "W5": 72, "W6": 57 }
+    },
+    {
+      "id": "R2",
+      "name": "新北貴和",
+      "city": "New Taipei",
+      "district": "Taishan",
+      "status": "recruiting",
+      "rents_ntd": {
+        "1BR": { "low": 6000, "mid": 10000, "high": 12000 },
+        "2BR": { "low": 11000, "mid": 18000, "high": 22000 },
+        "3BR": { "low": 15000, "mid": 24000, "high": 29000 }
+      },
+      "market_rent_ntd": { "1BR": 19000, "2BR": 30000, "3BR": 35000 },
+      "quota": { "1BR": 398, "2BR": 130, "3BR": 32 },
+      "historical_win_rate": 0.18,
+      "income_cap_ntd": { "mid": 27000, "high": 62000 },
+      "commute_minutes": { "W1": 60, "W2": 60, "W3": 54, "W4": 42, "W5": 82, "W6": 31 }
+    },
+    {
+      "id": "R3",
+      "name": "新北江翠",
+      "city": "New Taipei",
+      "district": "Banqiao",
+      "status": "recruiting",
+      "rents_ntd": {
+        "1BR": { "low": 9000, "mid": 14000, "high": 18000 },
+        "2BR": { "low": 12000, "mid": 20000, "high": 24000 },
+        "3BR": { "low": 16000, "mid": 26000, "high": 31000 }
+      },
+      "market_rent_ntd": { "1BR": 30000, "2BR": 35000, "3BR": 43000 },
+      "quota": { "1BR": 50, "2BR": 30, "3BR": 20 },
+      "historical_win_rate": 0.023,
+      "income_cap_ntd": { "mid": 27000, "high": 62000 },
+      "commute_minutes": { "W1": 30, "W2": 42, "W3": 43, "W4": 18, "W5": 62, "W6": 59 }
+    },
+    {
+      "id": "R4",
+      "name": "台北延吉",
+      "city": "Taipei",
+      "district": "Songshan",
+      "status": "recruiting",
+      "rents_ntd": {
+        "1BR": { "low": 11000, "mid": 17000, "high": 22000 },
+        "2BR": { "low": 19000, "mid": 29000, "high": 39000 },
+        "3BR": { "low": null, "mid": null, "high": null }
+      },
+      "market_rent_ntd": { "1BR": 30000, "2BR": 49000, "3BR": 60000 },
+      "quota": { "1BR": 122, "2BR": 38, "3BR": 0 },
+      "historical_win_rate": 0.0531,
+      "income_cap_ntd": { "mid": 31000, "high": 71000 },
+      "commute_minutes": { "W1": 25, "W2": 17, "W3": 22, "W4": 33, "W5": 46, "W6": 59 }
+    },
+    {
+      "id": "R5",
+      "name": "台北萬華",
+      "city": "Taipei",
+      "district": "Wanhua",
+      "status": "recruiting",
+      "rents_ntd": {
+        "1BR": { "low": 12000, "mid": 15000, "high": 17000 },
+        "2BR": { "low": 21000, "mid": 27000, "high": 30000 },
+        "3BR": { "low": 28000, "mid": 36000, "high": 40000 }
+      },
+      "market_rent_ntd": { "1BR": 25000, "2BR": 44000, "3BR": 51000 },
+      "quota": { "1BR": 195, "2BR": 89, "3BR": 16 },
+      "historical_win_rate": 0.118,
+      "income_cap_ntd": { "mid": 51000, "high": 71000 },
+      "commute_minutes": { "W1": 31, "W2": 43, "W3": 37, "W4": 23, "W5": 63, "W6": 67 }
+    },
+    {
+      "id": "R6",
+      "name": "桃園龍岡",
+      "city": "Taoyuan",
+      "district": "Zhongli",
+      "status": "recruiting",
+      "rents_ntd": {
+        "1BR": { "low": 5000, "mid": 8000, "high": 9000 },
+        "2BR": { "low": 10000, "mid": 15000, "high": 17000 },
+        "3BR": { "low": 13000, "mid": 19000, "high": 22000 }
+      },
+      "market_rent_ntd": { "1BR": 20000, "2BR": 23000, "3BR": 24000 },
+      "quota": { "1BR": 98, "2BR": 45, "3BR": 7 },
+      "historical_win_rate": 0.498,
+      "income_cap_ntd": { "mid": 25000, "high": 59000 },
+      "commute_minutes": { "W1": 82, "W2": 93, "W3": 85, "W4": 60, "W5": 109, "W6": 70 }
+    },
+    {
+      "id": "R7",
+      "name": "新北五谷",
+      "city": "New Taipei",
+      "district": "Sanchong",
+      "status": "occupied",
+      "rents_ntd": {
+        "1BR": { "low": 13000, "mid": 16000, "high": 18000 },
+        "2BR": { "low": 22000, "mid": 27000, "high": 30000 },
+        "3BR": { "low": 29000, "mid": 35000, "high": 39000 }
+      },
+      "market_rent_ntd": { "1BR": 28000, "2BR": 33000, "3BR": 45000 },
+      "original_quota": { "1BR": 115, "2BR": 28, "3BR": 18 },
+      "queue": { "1BR": 239, "2BR": 69, "3BR": 43 },
+      "income_cap_ntd": { "mid": 42000, "high": 59000 },
+      "commute_minutes": { "W1": 26, "W2": 46, "W3": 46, "W4": 24, "W5": 61, "W6": 52 }
+    },
+    {
+      "id": "R8",
+      "name": "桃園慈文",
+      "city": "Taoyuan",
+      "district": "TaoyuanCity",
+      "status": "occupied",
+      "rents_ntd": {
+        "1BR": { "low": 6000, "mid": 10000, "high": 12000 },
+        "2BR": { "low": null, "mid": null, "high": null },
+        "3BR": { "low": null, "mid": null, "high": null }
+      },
+      "market_rent_ntd": { "1BR": 18000, "2BR": 23000, "3BR": 32000 },
+      "original_quota": { "1BR": 288, "2BR": 0, "3BR": 0 },
+      "queue": { "1BR": 87, "2BR": 0, "3BR": 0 },
+      "income_cap_ntd": { "mid": 25000, "high": 59000 },
+      "commute_minutes": { "W1": 57, "W2": 73, "W3": 75, "W4": 61, "W5": 74, "W6": 56 }
+    },
+    {
+      "id": "R9",
+      "name": "台北光華",
+      "city": "Taipei",
+      "district": "Nangang",
+      "status": "under_construction",
+      "expected_years_left": 2.5,
+      "rents_ntd": {
+        "1BR": { "low": 13200, "mid": 20400, "high": 26400 },
+        "2BR": { "low": 15000, "mid": 22500, "high": 30300 },
+        "3BR": { "low": 20100, "mid": 32700, "high": 39000 }
+      },
+      "market_rent_ntd": { "1BR": 36000, "2BR": 38000, "3BR": 54000 },
+      "quota": { "1BR": 101, "2BR": 52, "3BR": 9 },
+      "commute_minutes": { "W1": 42, "W2": 41, "W3": 14, "W4": 43, "W5": 34, "W6": 69 }
+    },
+    {
+      "id": "R10",
+      "name": "台北稻香",
+      "city": "Taipei",
+      "district": "Beitou",
+      "status": "under_construction",
+      "expected_years_left": 3.0,
+      "rents_ntd": {
+        "1BR": { "low": 9400, "mid": 14700, "high": 18700 },
+        "2BR": { "low": 12500, "mid": 20800, "high": 24900 },
+        "3BR": { "low": 16000, "mid": 26000, "high": 31000 }
+      },
+      "market_rent_ntd": { "1BR": 24000, "2BR": 29000, "3BR": 33000 },
+      "quota": { "1BR": 304, "2BR": 119, "3BR": 45 },
+      "commute_minutes": { "W1": 32, "W2": 48, "W3": 51, "W4": 53, "W5": 69, "W6": 67 }
+    },
+    {
+      "id": "R11",
+      "name": "新北樹德",
+      "city": "New Taipei",
+      "district": "Shulin",
+      "status": "under_construction",
+      "expected_years_left": 1.25,
+      "rents_ntd": {
+        "1BR": { "low": 3900, "mid": 6100, "high": 7800 },
+        "2BR": { "low": 6900, "mid": 11500, "high": 13800 },
+        "3BR": { "low": 12000, "mid": 19400, "high": 23100 }
+      },
+      "market_rent_ntd": { "1BR": 13000, "2BR": 20000, "3BR": 32000 },
+      "quota": { "1BR": 188, "2BR": 102, "3BR": 52 },
+      "commute_minutes": { "W1": 45, "W2": 57, "W3": 47, "W4": 24, "W5": 83, "W6": 70 }
+    },
+    {
+      "id": "R12",
+      "name": "台北黎孝",
+      "city": "Taipei",
+      "district": "Daan",
+      "status": "under_construction",
+      "expected_years_left": 2.25,
+      "rents_ntd": {
+        "1BR": { "low": 14700, "mid": 22700, "high": 29400 },
+        "2BR": { "low": 16300, "mid": 24900, "high": 33500 },
+        "3BR": { "low": 17900, "mid": 29100, "high": 34700 }
+      },
+      "market_rent_ntd": { "1BR": 40000, "2BR": 42000, "3BR": 48000 },
+      "quota": { "1BR": 42, "2BR": 39, "3BR": 0 },
+      "commute_minutes": { "W1": 37, "W2": 14, "W3": 32, "W4": 48, "W5": 49, "W6": 62 }
+    }
+  ]
+}

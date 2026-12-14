@@ -1,0 +1,46 @@
+{
+  "simulation_defaults": {
+    "time_frame_years": 6,
+    "annual_discount_factor": 0.95,
+    "income_growth_mean": 0.03,
+    "income_growth_sd": 0.018,
+    "moving_cost_per_person_ntd": 3000,
+    "inertia_cost_default_ntd": {
+      "low": 10000,
+      "medium": 16000,
+      "high": 32000
+    },
+    "timevalue_share_of_wage": 0.25,
+    "tenure_rules": {
+      "base_years": 3,
+      "renewal_years": 3,
+      "max_general_years": 6
+    }
+  },
+  "annual_shock_probabilities": {
+    "p_marry_by_age": {
+      "18_24": 0.015,
+      "25_29": 0.06,
+      "30_34": 0.07,
+      "35_39": 0.025,
+      "40_54": 0.008
+    },
+    "p_child_if_married_by_age": {
+      "18_24": 0.10,
+      "25_29": 0.15,
+      "30_34": 0.14,
+      "35_39": 0.07,
+      "40_54": 0.01
+    },
+    "p_job_hub_switch_by_age": {
+      "18_29": 0.09,
+      "30_39": 0.06,
+      "40_54": 0.03
+    }
+  },
+  "private_rent_subsidy_ntd": {
+    "Taipei": { "rank_1": 8000, "rank_2": 5000, "rank_3": 3000 },
+    "New Taipei": { "rank_1": 5000, "rank_2": 4000, "rank_3": 2400 },
+    "Taoyuan": { "rank_1": 5000, "rank_2": 4000, "rank_3": 2400 }
+  }
+}
